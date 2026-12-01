@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEONFALL — a neon arcade shooter</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { text-align: center; }
+  canvas { background: #070818; border: 2px solid #24306e; border-radius: 6px;
+           box-shadow: 0 0 42px rgba(64, 224, 255, .25), 0 0 120px rgba(255, 62, 168, .12);
+           max-width: 96vw; height: auto; }
+  p.hint { color: #8fa3d9; font-size: 13px; margin: 10px 0 0; letter-spacing: .04em; }
+  p.hint b { color: #d7e3ff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <p class="hint"><b>Move</b> WASD / arrow keys / mouse &nbsp;·&nbsp; <b>Fire</b> hold Space or mouse button &nbsp;·&nbsp; <b>Enter</b> start &amp; restart &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
